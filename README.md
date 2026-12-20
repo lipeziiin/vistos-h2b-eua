@@ -12,7 +12,7 @@ Análise em Python (pandas e matplotlib) de 183.837 pedidos de visto H-2B, para 
 ## Base de dados
 - 183.837 linhas e 57 colunas; cada linha é um pedido de visto de uma empresa
 - Período: 2008 a 2026 (2026 está incompleto e foi excluído dos gráficos anuais)
-- Fonte: Departamento de Trabalho dos EUA (OFLC) - [COLE AQUI O LINK DA BASE]
+- Fonte: Departamento de Trabalho dos EUA (OFLC) - [https://basedosdados.org/dataset/ade90775-fe0d-4a79-8aed-e357e0a01819?table=12206d01-60cd-4873-be73-13e319226b3e]
 - O arquivo CSV não está no repositório por causa do tamanho
 
 ## Limpeza dos dados
